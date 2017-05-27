@@ -1,8 +1,8 @@
 Welcome to the wba2ss2017oezturkcakirstephan wiki!
 
-##Projektidee
+## Projektidee
 
-## Hausmeister Ahmet braucht mehr Überblick
+### Hausmeister Ahmet braucht mehr Überblick
 
 Ahmet ist Hausmeister in einem großen Wohnunternehmen im Raum Köln.
 Er ist für die Ordnung von viele Wohnungen zuständig. Die Mieter melden sich bei Ahmet, wenn es in deren Wohnungen irgendwelche Probleme gibt. Der Hausmeister kann seine handwerklichen Fähigkeiten bei Durchführung von kleineren Reparaturen oft umsetzen, dennoch werden für einige Probleme spezielle Handwerker benötigt. Aber auch bei diesen Terminen muss Ahmet anwesend sein. Die Mieter beschweren sich oft über die langen Wartezeiten. Zunächst muss Ahmet die Ruhe bewahren und schnell reagieren. Eine richtige Organisation ist ein wichtiger Aspekt, die Ahmet als Hausmeister unbedingt brauch
