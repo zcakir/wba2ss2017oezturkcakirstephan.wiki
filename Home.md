@@ -3,13 +3,13 @@ Welcome to the wba2ss2017oezturkcakirstephan wiki!
 
 ### SRP Analyse
 
-*_Dienstnutzer_ - Hausmeister, Mieter, Verwaltung (teilweise) Dienstanbieter
-*_Dienstnutzer_ (Mieter) stellt Mängelinformationen zur Verfügung.
-*_Dienstnutzer_ (Hausmeister) macht Organisation
-*_Dienstnutzer_ (Hausmeister) macht eine Ordnung und kategorisiert sie. Dienstanbieter (Hausmeister) stellt passende Handwerke bzw. Unternehmen zur Verfügung.
-*_Dienstnutzer_ (Hausmeister) macht Anfrage zur Vorgeschlagenen Unternehmen. Dienstnutzer ( Hausmeister) Stellt die Antwort zur Verfügung
-*_Dienstanbieter_ stellt Termintools zur Verfügung
-*_Dienstanbieter_ stellt Bewertungstools zur Verfügung
+* _Dienstnutzer_ - Hausmeister, Mieter, Verwaltung (teilweise) Dienstanbieter
+* _Dienstnutzer_ (Mieter) stellt Mängelinformationen zur Verfügung.
+* _Dienstnutzer_ (Hausmeister) macht Organisation
+* _Dienstnutzer_ (Hausmeister) macht eine Ordnung und kategorisiert sie. Dienstanbieter (Hausmeister) stellt passende Handwerke bzw. Unternehmen zur Verfügung.
+* _Dienstnutzer_ (Hausmeister) macht Anfrage zur Vorgeschlagenen Unternehmen. Dienstnutzer ( Hausmeister) Stellt die Antwort zur Verfügung
+* _Dienstanbieter_ stellt Termintools zur Verfügung
+* _Dienstanbieter_ stellt Bewertungstools zur Verfügung
 
 ### Ressourcen Modellierung
 
