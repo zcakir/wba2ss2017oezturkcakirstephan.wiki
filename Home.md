@@ -31,3 +31,4 @@ Task | Get | Liefert alle aktuellen Tasks | application/json | application/json
 /Task/{:id} |Put | Aktualisiert bestimmten Task| application/json | application/json 
 /Task/{:id} |Get | Liefert bestimmten Task| application/json | application/json 
 /Task/{:id} |Delete | Löscht einen bestimmten Task| application/json | application/json 
+.
